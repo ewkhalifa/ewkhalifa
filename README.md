@@ -1,8 +1,6 @@
 # Eyad Alkhalifa
 
-I’m a Software Engineering student at King Fahd University of Petroleum and Minerals (KFUPM). My interests are product management, product development and cloud computing.
-
-I’m especially interested in how teams decide what to build, turn feedback into product decisions and use cloud services to support a growing user base.
+I study Software Engineering at King Fahd University of Petroleum and Minerals (KFUPM). I’m interested in how product teams decide what to build, how user feedback shapes the next release and how cloud services help an application grow.
 
 ## Selected projects
 
